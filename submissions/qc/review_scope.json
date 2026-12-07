@@ -1,0 +1,3243 @@
+{
+  "reviewed_at": "2026-12-07T14:46:05+07:00",
+  "scope": "Công cụ đã kiểm tra đủ dữ liệu; phần xem ảnh/video được làm trên mẫu đã chọn. Không dùng gold và không coi đây là đánh giá độ chính xác cho toàn bộ dữ liệu.",
+  "automatic_coverage": {
+    "state_frames": 1440,
+    "images": 12,
+    "landmark_points": 600
+  },
+  "state_sample": {
+    "clip_id": "g01-c1",
+    "n": 115,
+    "frames": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479
+    ],
+    "eye_frames": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      466,
+      467,
+      468,
+      469,
+      470,
+      471,
+      472,
+      473,
+      474,
+      475,
+      476,
+      477,
+      478,
+      479
+    ],
+    "mouth_frames": [
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      80,
+      82,
+      84,
+      86,
+      88,
+      90,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      106,
+      108,
+      110,
+      112
+    ],
+    "fields": "Đã xem mắt và miệng trên các ảnh ghép theo frame. Mỗi mẫu chỉ kiểm những trường đã nêu, không phải tất cả thuộc tính của mọi frame."
+  },
+  "landmark_sample": {
+    "n": 178,
+    "units": [
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 0,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 1,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 2,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 3,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 4,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 5,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 6,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 7,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 8,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 9,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 10,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 11,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 12,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 13,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 14,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 15,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 16,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 17,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 18,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 19,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 20,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 21,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 22,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 23,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 24,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 25,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 26,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 27,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 28,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 29,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 30,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 31,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 32,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 33,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 34,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 35,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 36,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 37,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 38,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 39,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 40,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 41,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 42,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 43,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 44,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 45,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 46,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 47,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 48,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 24,
+        "point_id": 49,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 0,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 1,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 2,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 3,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 4,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 5,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 6,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 7,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 8,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 9,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 10,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 11,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 12,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 13,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 14,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 15,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 16,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 17,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 18,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 19,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 20,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 21,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 22,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 23,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 24,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 25,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 26,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 27,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 28,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 29,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 30,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 31,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 32,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 33,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 34,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 35,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 36,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 37,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 38,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 39,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 40,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 41,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 42,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 43,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 44,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 45,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 46,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 47,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 48,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 143,
+        "point_id": 49,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 0,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 1,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 2,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 3,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 4,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 5,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 6,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 7,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 8,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 9,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 10,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 11,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 12,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 13,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 14,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 15,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 16,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 17,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 18,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 19,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 20,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 21,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 22,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 23,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 24,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 25,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 26,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 27,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 28,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 29,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 30,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 31,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 32,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 33,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 34,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 35,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 36,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 37,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 38,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 39,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 40,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 41,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 42,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 43,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 44,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 45,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 46,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 47,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 48,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c1",
+        "source_frame": 292,
+        "point_id": 49,
+        "scope": "Đã xem vị trí và visibility trên ảnh chồng nhãn."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 0,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 1,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 2,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 3,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 4,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 5,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 6,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 7,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 8,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 9,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 14,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 15,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 16,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 17,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 18,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 19,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 20,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 21,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 22,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 23,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 24,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 25,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 26,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 27,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 28,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c2r",
+        "source_frame": 0,
+        "point_id": 29,
+        "scope": "Chỉ kiểm visibility và lý do; không chấm tọa độ của điểm bị kính râm che."
+      },
+      {
+        "clip_id": "g01-c3",
+        "source_frame": 95,
+        "point_id": 12,
+        "scope": "Chỉ kiểm lý do visibility trong bản export."
+      },
+      {
+        "clip_id": "g01-c3",
+        "source_frame": 95,
+        "point_id": 13,
+        "scope": "Chỉ kiểm lý do visibility trong bản export."
+      }
+    ],
+    "before_confirmed_errors": 28,
+    "after_confirmed_errors": 0,
+    "counting": "Mẫu có 10 điểm lông mày thiếu lý do, 16 điểm mắt chưa có căn cứ để để occluded và 2 điểm mũi c3 thiếu lý do. Mỗi điểm chỉ tính một lần, không đếm theo số cờ. Chỉ tính các tiêu chí visibility/vị trí đã kiểm trong mẫu."
+  },
+  "event_sample": {
+    "n": 2,
+    "clip_id": "g01-c1",
+    "intervals": [
+      [
+        18,
+        33
+      ],
+      [
+        278,
+        293
+      ]
+    ],
+    "excluded_pending": [
+      [
+        468,
+        479
+      ]
+    ],
+    "coverage": "Đợt đầu chỉ kiểm các đoạn sự kiện dương tính của c1, chưa rà sự kiện bỏ sót/thừa ở cả ba video. Phần xem bổ sung được ghi ở additional_visual_review."
+  },
+  "human_review_complete": true,
+  "remaining": [],
+  "agreement_note": "So bản chính sau sửa của A với bản c1 độc lập của B được giữ nguyên. Đồng thuận cho biết hai người giống nhau đến đâu, không phải accuracy so với gold hay tỷ lệ lỗi đã xác nhận.",
+  "additional_visual_review": {
+    "reviewed_at": "2026-12-07T14:56:43+07:00",
+    "images": 12,
+    "timeline_sampling": "Lấy frame 0, 5, …, 475 ở mỗi clip: tổng cộng 288 mẫu trải dọc ba video. Các mốc cần làm rõ ở c1/c3 được xem thêm từng frame.",
+    "c3_per_frame_ranges": [
+      [
+        10,
+        34
+      ],
+      [
+        64,
+        106
+      ],
+      [
+        160,
+        183
+      ],
+      [
+        214,
+        257
+      ],
+      [
+        344,
+        385
+      ]
+    ],
+    "c3_yawn_boundaries": [
+      281,
+      282,
+      311,
+      312
+    ],
+    "landmark_scope": "Xem điểm nhãn chồng lên ảnh để kiểm tra thứ tự điểm, visibility và vị trí tổng thể; không chấm sai số pixel so với gold.",
+    "found_additional_state_errors": 137,
+    "corrected_csv_dataset": "normalized",
+    "submitted_export_corrected": true
+  },
+  "expanded_state_sample": {
+    "n": 459,
+    "units": [
+      {
+        "clip_id": "g01-c1",
+        "frame": 14
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 15
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 16
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 17
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 18
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 19
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 20
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 21
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 22
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 23
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 24
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 25
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 26
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 27
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 28
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 29
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 30
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 31
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 32
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 33
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 34
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 35
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 36
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 68
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 70
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 72
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 74
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 76
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 78
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 80
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 82
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 84
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 86
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 88
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 90
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 92
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 94
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 96
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 98
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 100
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 102
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 104
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 106
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 108
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 110
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 112
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 138
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 139
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 140
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 141
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 142
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 143
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 144
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 145
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 146
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 147
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 148
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 149
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 188
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 189
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 190
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 191
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 192
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 193
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 194
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 195
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 196
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 197
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 198
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 199
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 200
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 228
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 229
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 230
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 231
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 232
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 233
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 234
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 235
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 275
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 276
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 277
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 278
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 279
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 280
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 281
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 282
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 283
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 284
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 285
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 286
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 287
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 288
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 289
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 290
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 291
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 292
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 293
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 294
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 295
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 296
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 466
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 467
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 468
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 469
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 470
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 471
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 472
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 473
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 474
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 475
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 476
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 477
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 478
+      },
+      {
+        "clip_id": "g01-c1",
+        "frame": 479
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 0
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 5
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 10
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 15
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 20
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 25
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 30
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 35
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 40
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 45
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 50
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 54
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 55
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 60
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 65
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 70
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 75
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 79
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 80
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 85
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 90
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 95
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 100
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 105
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 110
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 115
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 120
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 125
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 130
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 135
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 140
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 145
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 150
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 155
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 160
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 165
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 170
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 175
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 180
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 185
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 190
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 195
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 200
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 205
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 210
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 215
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 220
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 225
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 230
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 235
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 240
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 245
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 250
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 255
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 260
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 265
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 266
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 267
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 270
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 275
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 280
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 285
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 290
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 295
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 296
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 300
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 305
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 310
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 315
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 320
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 325
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 330
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 335
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 340
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 345
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 350
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 355
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 360
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 365
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 370
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 375
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 376
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 380
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 385
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 390
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 395
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 399
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 400
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 405
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 410
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 415
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 420
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 425
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 430
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 435
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 440
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 445
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 450
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 455
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 460
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 465
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 470
+      },
+      {
+        "clip_id": "g01-c2",
+        "frame": 475
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 0
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 5
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 10
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 11
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 12
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 13
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 14
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 15
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 16
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 17
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 18
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 19
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 20
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 21
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 22
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 23
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 24
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 25
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 26
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 27
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 28
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 29
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 30
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 31
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 32
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 33
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 34
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 35
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 40
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 45
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 50
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 55
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 60
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 64
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 65
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 66
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 67
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 68
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 69
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 70
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 71
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 72
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 73
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 74
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 75
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 76
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 77
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 78
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 79
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 80
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 81
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 82
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 83
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 84
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 85
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 86
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 87
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 88
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 89
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 90
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 91
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 92
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 93
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 94
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 95
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 96
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 97
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 98
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 99
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 100
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 101
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 102
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 103
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 104
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 105
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 106
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 110
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 115
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 120
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 125
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 130
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 135
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 140
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 145
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 150
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 155
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 160
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 161
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 162
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 163
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 164
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 165
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 166
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 167
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 168
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 169
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 170
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 171
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 172
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 173
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 174
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 175
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 176
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 177
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 178
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 179
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 180
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 181
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 182
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 183
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 185
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 190
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 195
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 200
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 205
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 210
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 214
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 215
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 216
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 217
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 218
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 219
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 220
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 221
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 222
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 223
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 224
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 225
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 226
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 227
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 228
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 229
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 230
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 231
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 232
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 233
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 234
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 235
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 236
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 237
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 238
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 239
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 240
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 241
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 242
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 243
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 244
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 245
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 246
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 247
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 248
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 249
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 250
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 251
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 252
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 253
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 254
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 255
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 256
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 257
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 260
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 265
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 270
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 275
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 280
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 281
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 282
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 285
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 290
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 295
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 300
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 305
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 310
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 311
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 312
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 315
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 320
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 325
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 330
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 335
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 340
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 344
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 345
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 346
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 347
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 348
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 349
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 350
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 351
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 352
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 353
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 354
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 355
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 356
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 357
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 358
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 359
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 360
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 361
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 362
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 363
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 364
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 365
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 366
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 367
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 368
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 369
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 370
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 371
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 372
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 373
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 374
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 375
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 376
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 377
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 378
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 379
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 380
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 381
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 382
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 383
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 384
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 385
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 390
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 395
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 400
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 405
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 410
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 415
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 420
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 425
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 430
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 435
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 440
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 445
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 450
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 455
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 460
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 465
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 470
+      },
+      {
+        "clip_id": "g01-c3",
+        "frame": 475
+      }
+    ],
+    "confirmed_errors": {
+      "before": 137,
+      "after": 0
+    }
+  },
+  "round3_verification": {
+    "verified_at": "2026-12-07T15:23:07+07:00",
+    "method": "Đã chuẩn hóa ZIP c3 export lại từ CVAT và đối chiếu từng trường với bản sửa đã review: state và landmark đều khớp. Lần 3 là kiểm bản export, không có thêm lượt xem ảnh/video."
+  },
+  "final_signoff": {
+    "reviewer": "Tuyền",
+    "confirmed_at": "2026-12-07T15:34:00+07:00",
+    "confirmation": "Người phụ trách đã xác nhận chốt review trong phiên làm việc.",
+    "scope": "Chốt kết quả trên mẫu đã kiểm; không coi đây là accuracy của toàn bộ dữ liệu.",
+    "pending_event": "c1 frame 468–479 vẫn pending do chạm cuối clip; đã xem và không tính là lỗi hay sự kiện dương tính đã xác nhận."
+  }
+}

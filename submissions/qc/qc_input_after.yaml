@@ -1,0 +1,26 @@
+layers:
+- name: A_state_frames_reviewed_sample
+  sample_n: 459
+  confirmed_errors: 0
+- name: A_landmark_points_targeted
+  sample_n: 178
+  confirmed_errors: 0
+- name: B_complete_reviewed_positive_events
+  sample_n: 3
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+- Đã xem 12 ảnh và lấy mẫu video cách mỗi 5 frame, rồi xem từng frame quanh các mốc cần kiểm tra. Danh sách mẫu
+  nằm trong review_scope.json.
+- Lỗi state được tính khi nhãn khác với hình ảnh đã xem trong mẫu. Số này không phải số chỗ A và B gán khác nhau,
+  cũng không phải accuracy so với gold.
+- Các sửa đổi đã được đưa lên CVAT và kiểm lại bằng ZIP c3 export lần 3. Dữ liệu trong normalized/ được sinh từ
+  bộ ZIP after mới đó.
+- Đoạn nhắm mắt cuối c1 vẫn giữ pending vì clip kết thúc giữa sự kiện. Đoạn này không tính vào số sự kiện dương
+  tính đã xác nhận.
+- Tuyền đã xác nhận chốt review. Các lỗi đã sửa được kiểm lại bằng bản export CVAT; kết luận QC áp dụng cho mẫu
+  đã nêu.

@@ -196,3 +196,11 @@ review_log statuses, one root cause → several flags, link caveat) and ends wit
 at in CVAT, usual fix) for the rules present. Every rule in `RULES` has help text (unit test). Rendered from
 `demo rehearse --mode offline` and checked in headless Chrome; samples in `examples/demo_offline/report_*.html`.
 Tests: 81 passed, 1 skipped; demo rehearse offline PASS.
+
+## QC review note wording (2026-12-07)
+
+Validated all 15 review rows and confirmed that the rewrite changes only explanatory text. Pytest with Python UTF-8 mode: 78 passed, 7 skipped. Offline demo rehearsal: PASS on synthetic fixtures.
+
+## QC CSV note wording (2026-12-07)
+
+Checked that the CSV rewrite changes only evidence text. Pytest exit code: 0. Offline rehearsal exit code: 0.

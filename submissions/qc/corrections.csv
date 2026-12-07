@@ -1,0 +1,675 @@
+file,frame_or_image,object,before,after,evidence,status
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,songmui.visibility_reason,none,mask,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,p12.outside,0,1,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,p12.occluded,1,0,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,p13.outside,0,1,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,p13.occluded,1,0,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,moingoai.visibility_reason,other,mask,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00095.png,moitrong.visibility_reason,other,mask,Kh?u trang che ph?n d??i m?i v? mi?ng. Ph?n b? che ???c ghi theo nh?ng g? nh?n th?y tr?n ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00170.png,mattrai.visibility_reason,other,hand,Tay che m?t tr?i trong ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00217.png,matphai.visibility_reason,other,sunglasses,K?nh r?m che hai m?t trong ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-landmark-g01-c3.zip,g01-c3_f00217.png,mattrai.visibility_reason,other,sunglasses,K?nh r?m che hai m?t trong ?nh.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,14,eye_left,open,half,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,14,eye_right,open,half,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,14,eye,open,half,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,15,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,16,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,17,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,18,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,19,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,20,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,21,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,22,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,23,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,24,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,25,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,26,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,26,eye,unknown,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,26,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,26,review_reason,asymmetric,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,26,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,27,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,eye_right,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,eye,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,review_reason,none,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,can_review,false,true,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,28,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,29,eye_left,half,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,29,eye,unknown,closed,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,29,gaze,road,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,29,review_reason,asymmetric,ambiguous_target,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,29,phone_event,false,unknown,"?? xem l?c m?t h?, nh?m r?i m? l?i ?? ch?nh nh?n ??ng ?o?n.",applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,70,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,70,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,70,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,70,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,71,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,71,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,71,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,71,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,72,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,72,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,72,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,72,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,73,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,73,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,73,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,73,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,74,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,74,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,74,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,74,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,75,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,75,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,75,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,75,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,76,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,76,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,76,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,76,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,77,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,77,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,77,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,77,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,78,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,78,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,78,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,78,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,79,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,79,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,79,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,79,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,80,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,80,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,80,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,80,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,81,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,81,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,81,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,81,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,82,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,82,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,82,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,82,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,83,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,83,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,83,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,83,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,84,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,84,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,84,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,84,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,85,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,85,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,85,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,85,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,86,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,86,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,86,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,86,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,87,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,87,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,87,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,87,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,88,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,88,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,88,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,88,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,89,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,89,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,89,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,89,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,90,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,90,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,90,can_review,false,true,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,90,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,91,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,91,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,91,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,92,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,92,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,92,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,93,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,93,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,93,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,94,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,94,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,94,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,95,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,95,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,95,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,96,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,96,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,96,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,97,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,97,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,97,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,98,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,98,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,98,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,99,mouth,unknown,occluded,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,99,review_reason,other,occlusion,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,99,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,100,mouth,unknown,closed,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,100,review_reason,other,none,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,100,can_review,true,false,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,101,mouth,unknown,closed,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,101,review_reason,other,none,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,101,can_review,true,false,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,102,mouth,unknown,closed,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,102,review_reason,other,none,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,102,can_review,true,false,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,103,mouth,unknown,closed,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,103,review_reason,other,none,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,103,can_review,true,false,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,104,mouth,unknown,closed,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,104,review_reason,other,none,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,104,can_review,true,false,Kh?u trang che mi?ng t? khung 70 ??n 99. T? khung 100 ?? th?y mi?ng tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,164,eye_left,open,occluded,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,164,eye,open,occluded,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,164,review_reason,none,occlusion,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,164,can_review,false,true,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,164,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,165,eye_left,open,occluded,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,165,eye,open,occluded,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,165,review_reason,none,occlusion,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,165,can_review,false,true,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,165,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,166,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,167,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,168,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,169,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,170,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,171,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,172,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,173,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,174,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,175,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,176,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,177,eyes_closed_event,false,unknown,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,178,eye_left,occluded,open,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,178,eye,occluded,open,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,178,review_reason,occlusion,none,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,178,can_review,true,false,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,179,eye_left,occluded,open,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,179,eye,occluded,open,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,179,review_reason,occlusion,none,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,179,can_review,true,false,Tay che m?t tr?i t? khung 164 ??n 177.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,217,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,218,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,219,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,220,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,221,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,222,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,223,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,224,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,225,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,226,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,227,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,228,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,229,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,230,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,231,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,232,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,233,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,234,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,235,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,236,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,237,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,238,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,239,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,240,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,241,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,eye_left,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,eye_right,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,eye,open,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,review_reason,none,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,can_review,false,true,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,242,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,eye_left,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,eye_right,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,eye,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,review_reason,other,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,243,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,eye_left,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,eye_right,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,eye,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,review_reason,other,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,244,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,eye_left,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,eye_right,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,eye,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,review_reason,other,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,245,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,eye_left,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,eye_right,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,eye,unknown,occluded,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,gaze,road,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,review_reason,other,occlusion,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,eyes_closed_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,246,phone_event,false,unknown,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,247,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,247,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,247,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,247,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,247,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,248,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,248,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,248,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,248,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,248,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,249,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,249,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,249,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,249,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,249,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,250,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,250,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,250,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,250,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,250,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,251,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,251,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,251,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,251,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,251,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,252,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,252,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,252,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,252,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,252,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,253,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,253,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,253,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,253,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,253,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,254,eye_left,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,254,eye_right,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,254,eye,unknown,open,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,254,review_reason,other,none,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,254,can_review,true,false,K?nh r?m che m?t t? khung 217 ??n 246. Sang khung 247 ?? th?y m?t tr? l?i.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,349,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,349,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,349,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,349,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,350,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,350,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,350,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,350,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,351,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,351,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,351,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,351,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,352,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,352,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,352,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,352,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,353,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,353,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,353,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,353,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,354,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,354,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,354,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,354,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,355,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,355,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,355,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,355,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,356,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,356,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,356,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,356,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,357,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,357,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,357,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,357,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,358,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,358,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,358,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,358,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,359,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,359,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,359,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,359,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,360,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,360,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,360,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,360,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,361,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,361,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,361,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,361,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,362,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,362,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,362,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,362,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,363,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,363,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,363,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,363,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,364,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,364,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,364,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,364,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,365,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,365,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,365,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,365,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,366,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,366,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,366,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,366,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,367,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,367,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,367,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,367,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,368,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,368,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,368,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,368,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,369,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,369,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,369,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,369,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,370,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,370,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,370,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,370,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,371,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,371,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,371,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,371,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,372,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,372,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,372,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,372,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,373,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,373,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,373,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,373,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,374,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,374,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,374,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,374,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,375,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,375,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,375,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,375,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,376,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,376,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,376,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,376,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,377,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,377,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,377,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,377,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,378,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,378,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,378,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,378,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,379,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,379,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,379,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,379,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,380,mouth,closed,occluded,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,380,review_reason,none,occlusion,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,380,can_review,false,true,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
+day21-g01-state-g01-c3.zip,380,yawn_event,false,unknown,Kh?u trang che mi?ng t? khung 349 ??n 380.,applied_verified_in_round3_CVAT_export
