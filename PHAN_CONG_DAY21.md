@@ -1,14 +1,14 @@
 # Phân công Day 21 — Nhóm g01 (4 người)
 
 Nhóm thống nhất: **2 người gán nhãn, 1 người QC, 1 người viết báo cáo**.
-Điền tên thật hoặc mã thành viên vào bảng nội bộ; dùng mã thành viên trong bài nộp public.
+**Nhóm trưởng:** Đặng Anh Tuyền — `2A202603039` (thành viên C).
 
 | Thành viên | Người nhận | Vai trò | Khối lượng gán nhãn |
 |---|---|---|---|
-| A | … | Gán nhãn chính c1, c2 | 2 video + 8 ảnh |
-| B | … | Gán c3; tự gán thêm c1 để so sánh với A | 2 video (c3 và c1) + 7 ảnh |
-| C | … | Data engineer, reviewer, QC | Kiểm tra toàn bộ bài, phân xử bất đồng |
-| D | … | Viết báo cáo, tổng hợp bài nộp | README, báo cáo và kiểm danh sách nộp |
+| A | Nguyễn Cao Ngọc Đức — `2A202603178` | Gán nhãn chính c1, c2 | 2 video + 8 ảnh |
+| B | Trần Thọ Lâm — `2A202603025` | Gán c3; tự gán thêm c1 để so sánh với A | 2 video (c3 và c1) + 7 ảnh |
+| C | Đặng Anh Tuyền — `2A202603039` | Nhóm trưởng; data engineer, reviewer, QC | Kiểm tra toàn bộ bài, phân xử bất đồng |
+| D | Lê Trung Tá — `2A202603213` | Viết báo cáo, tổng hợp bài nộp | README, báo cáo và kiểm danh sách nộp |
 
 ## 1. Chuẩn bị chung
 
