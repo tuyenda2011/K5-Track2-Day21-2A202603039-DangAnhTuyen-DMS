@@ -3,7 +3,7 @@
 Nhóm thống nhất: **2 người gán nhãn, 1 người QC, 1 người viết báo cáo**.
 Điền tên thật hoặc mã thành viên vào bảng nội bộ; dùng mã thành viên trong bài nộp public.
 
-| Thành viên | Người nhận | Vai trò | Khối lượng gán nhãn |
+| Thành viên | Người nhận | Vaii trò | Khối lượng gán nhãn |
 |---|---|---|---|
 | A | … | Gán nhãn chính c1, c2 | 2 video + 8 ảnh |
 | B | … | Gán c3; tự gán thêm c1 để so sánh với A | 2 video (c3 và c1) + 7 ảnh |
