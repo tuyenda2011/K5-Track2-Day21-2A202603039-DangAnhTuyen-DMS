@@ -6,7 +6,7 @@ Nhóm thống nhất: **2 người gán nhãn, 1 người QC, 1 người viết 
 | Thành viên | Người nhận | Vai trò | Khối lượng gán nhãn |
 |---|---|---|---|
 | A | … | Gán nhãn chính c1, c2 | 2 video + 8 ảnh |
-| B | … | Gán c3 và gán độc lập c1 | 2 lượt video + 7 ảnh |
+| B | … | Gán c3; tự gán thêm c1 để so sánh với A | 2 video (c3 và c1) + 7 ảnh |
 | C | … | Data engineer, reviewer, QC | Kiểm tra toàn bộ bài, phân xử bất đồng |
 | D | … | Viết báo cáo, tổng hợp bài nộp | README, báo cáo và kiểm danh sách nộp |
 
@@ -21,49 +21,116 @@ Nhóm thống nhất: **2 người gán nhãn, 1 người QC, 1 người viết 
 
 ## 2. Thành viên A — Gán c1 và c2
 
-### Phạm vi
+**A phụ trách phần chính của cả c1 và c2. Tổng cộng: 2 video + 8 ảnh (6 ảnh tổng hợp + 2 ảnh thật LaPa).**
 
-- Video `g01-c1.mp4`, `g01-c2.mp4`: mỗi clip 16 giây, 480 frame ở 30 fps.
-- Ảnh tổng hợp: toàn bộ 3 ảnh `g01-c1_f*.png` và 3 ảnh `g01-c2_f*.png`.
-- Ảnh thật: `g01-c1r_lapa_3955689260_0.jpg`, `g01-c2r_lapa_9241149237_0.jpg`.
-- Dùng `create-tasks --clips c1` và `create-tasks --clips c2` cho task chính.
+Video nằm trong `data/prepared/`; ảnh nằm trong `data/prepared/anchors/`. Mỗi video dài 16 giây, 480 frame ở 30 fps.
 
-### Việc cần làm
+### Phần 1 — Gán c1
 
-1. Mỗi video có một rectangle track `face_state` cho tài xế; đặt `role=driver`, `driver_id=drv-g01`.
-2. Gán đầy đủ state, event, `review_reason` và `can_review` theo guideline; dùng `unknown` khi không đủ bằng chứng.
-3. Mỗi ảnh có một box `face` và 7 skeleton, đủ 50 ID, tất cả cùng group. Dùng đúng `face_uid` theo clip; ảnh LaPa dùng clip ID có đuôi `r`.
-4. Xuất annotations-only lần đầu; tự kiểm phần mình rồi bàn giao cho C.
-5. Nhận flag từ C, xem lại trên CVAT; sửa lỗi đã xác nhận, Save và xuất lượt mới vào `exports/after/`.
-6. Gửi D ghi chú về ca khó và cách xử lý thực tế.
+| Dữ liệu | File cần làm | Cần gán gì? |
+|---|---|---|
+| 1 video | `g01-c1.mp4` | Box track mặt tài xế, trạng thái mắt/miệng/đầu/hướng nhìn và các sự kiện theo guideline |
+| Ảnh tổng hợp 1 | `g01-c1_f00024.png` | 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
+| Ảnh tổng hợp 2 | `g01-c1_f00143.png` | Như trên |
+| Ảnh tổng hợp 3 | `g01-c1_f00292.png` | Như trên |
+| Ảnh thật LaPa | `g01-c1r_lapa_3955689260_0.jpg` | Gán mặt được chỉ định trong hướng dẫn nhóm: 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
 
-### Bàn giao
+1. Tạo task cho c1 theo hướng dẫn `create-tasks --clips c1` (dry-run trước). Có **2 task chính**: một task video và một task landmark chứa 4 ảnh. A dùng bản chính, không dùng `--replica 2`.
+2. Tự gán đầy đủ video và 4 ảnh; Save nhãn trên CVAT.
+3. Export **2 ZIP annotations-only** lần đầu, gửi C để gom vào `exports/before/`.
+4. Nhận danh sách lỗi từ C, xem lại bằng chứng, sửa lỗi đã xác nhận trên CVAT và Save.
+5. Export lại **2 ZIP mới**, gửi C để gom vào `exports/after/`. Giữ cả bản trước sửa và sau sửa.
 
-- **4 ZIP before + 4 ZIP after**: state và landmark của c1, c2.
-- Ghi chú ca khó, lỗi đã sửa và bằng chứng clip/frame hoặc tên ảnh.
-- Không cho B xem nhãn c1 trước khi cả hai hoàn thành bản gán độc lập.
+**C1 được cả A và B gán riêng để đo đồng thuận.** A không xem hoặc trao đổi đáp án c1 của B, và không cho B xem nhãn c1 của mình trước khi cả hai hoàn thành. B chỉ gán lại video và 3 ảnh tổng hợp c1; **ảnh LaPa c1 do A phụ trách**.
+
+### Phần 2 — Gán c2
+
+| Dữ liệu | File cần làm | Cần gán gì? |
+|---|---|---|
+| 1 video | `g01-c2.mp4` | Box track mặt tài xế, các state và event đầy đủ như khi gán c1 |
+| Ảnh tổng hợp 1 | `g01-c2_f00057.png` | 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
+| Ảnh tổng hợp 2 | `g01-c2_f00179.png` | Như trên |
+| Ảnh tổng hợp 3 | `g01-c2_f00274.png` | Như trên |
+| Ảnh thật LaPa | `g01-c2r_lapa_9241149237_0.jpg` | Gán mặt được chỉ định trong hướng dẫn nhóm: 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
+
+1. Tạo task cho c2 theo hướng dẫn `create-tasks --clips c2` (dry-run trước). Có **2 task chính**: một task video và một task landmark chứa 4 ảnh.
+2. Gán đầy đủ video và 4 ảnh; Save rồi export **2 ZIP annotations-only** lần đầu, gửi C để gom vào `exports/before/`.
+3. Nhận lỗi từ C, xem lại, sửa lỗi đã xác nhận trên CVAT và Save.
+4. Export lại **2 ZIP mới**, gửi C để gom vào `exports/after/`. Không ghi đè bản trước sửa.
+
+### Quy tắc A cần áp dụng cho cả c1 và c2
+
+- Mỗi video có một rectangle track `face_state` cho tài xế: `role=driver`, `driver_id=drv-g01`.
+- Gán các thuộc tính mắt trái/phải, mắt tổng hợp, miệng, đầu, hướng nhìn và ba event `yawn`, `eyes_closed`, `phone` theo [STUDENT_LAB.md §4](STUDENT_LAB.md#4-guideline-nhãn-schema-lab-v11).
+- Ghi `review_reason`, đặt `can_review` đúng guideline; dùng `unknown` khi thiếu bằng chứng.
+- Mỗi ảnh có một box `face` và đủ 7 skeleton/50 ID, tất cả cùng group; xử lý visible/occluded/outside và lý do đúng guideline.
+- `face_uid` cho ảnh tổng hợp c1/c2 lần lượt là `g01-c1-drv`, `g01-c2-drv`; cho ảnh LaPa là `g01-c1r-drv`, `g01-c2r-drv`. Xem hướng dẫn nhóm để chọn đúng mặt trong ảnh thật.
+- Khi C đã đo đồng thuận c1, cùng B và C xem các chỗ khác nhau, giải thích bằng chứng và thống nhất cách xử lý.
+
+### A cần bàn giao những gì?
+
+| Thời điểm | A gửi C | Nơi C gom file |
+|---|---|---|
+| Gán c1 xong lần đầu | 2 ZIP c1: 1 state + 1 landmark | `exports/before/` |
+| Gán c2 xong lần đầu | 2 ZIP c2: 1 state + 1 landmark | `exports/before/` |
+| Sửa c1 xong theo QC | 2 ZIP c1 mới: 1 state + 1 landmark | `exports/after/` |
+| Sửa c2 xong theo QC | 2 ZIP c2 mới: 1 state + 1 landmark | `exports/after/` |
+
+Tổng cộng A gửi **8 ZIP qua các lượt: 4 before + 4 after**. A không phải xuất bản overlap `-r2`; phần đó do B bàn giao.
+
+Đồng thời gửi D ghi chú ca khó, lỗi đã sửa và bằng chứng clip/frame hoặc tên ảnh để viết báo cáo. Mọi ZIP chỉ chứa nhãn, không kèm ảnh/video, và được kiểm metadata trước khi chia sẻ.
 
 ## 3. Thành viên B — Gán c3 và gán độc lập c1
 
-### Phạm vi
+**B có hai phần việc riêng: làm phần chính c3 và tự gán thêm c1 để người QC so sánh với bản c1 của A. Tổng cộng: 2 video + 7 ảnh.**
 
-- Phần chính: video `g01-c3.mp4`, 3 ảnh `g01-c3_f*.png`, ảnh thật `g01-c3r_lapa_3499930831_0.jpg`.
-- Phần độc lập: video c1 và **3 ảnh tổng hợp c1**; không gán lặp ảnh LaPa của c1.
-- Dùng `create-tasks --clips c3` cho phần chính; `create-tasks --clips c1 --replica 2` cho phần độc lập.
+### Phần 1 — Gán c3 (phần chính do B phụ trách)
 
-### Việc cần làm
+| Dữ liệu | File cần làm | Cần gán gì? |
+|---|---|---|
+| 1 video | `g01-c3.mp4` | Box track mặt tài xế, trạng thái mắt/miệng/đầu/hướng nhìn và các sự kiện theo guideline |
+| Ảnh tổng hợp 1 | `g01-c3_f00095.png` | 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
+| Ảnh tổng hợp 2 | `g01-c3_f00170.png` | Như trên |
+| Ảnh tổng hợp 3 | `g01-c3_f00217.png` | Như trên |
+| Ảnh thật LaPa | `g01-c3r_lapa_3499930831_0.jpg` | Gán mặt được chỉ định trong hướng dẫn nhóm: 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
 
-1. Gán c3 theo cùng quy tắc state/event/landmark như A.
-2. Hoàn thành bản c1 độc lập, không xem hoặc trao đổi đáp án c1 của A trước khi xong.
-3. Xuất c3 lần đầu, gửi C; nhận flag, sửa c3 trên CVAT và xuất lại.
-4. Xuất riêng 2 task c1 có đuôi `-r2` làm overlap; giữ bản độc lập này để đo đồng thuận trước khi phân xử.
-5. Sau khi C đo đồng thuận, giải thích các điểm bất đồng bằng bằng chứng; gửi D ghi chú ca khó.
+Video nằm trong `data/prepared/`; ảnh nằm trong `data/prepared/anchors/`.
 
-### Bàn giao
+1. Tạo task cho c3 theo hướng dẫn `create-tasks --clips c3` (dry-run trước). Có **2 task**: một task video và một task landmark chứa 4 ảnh.
+2. Gán xong, Save và export **2 ZIP annotations-only** lần đầu; gửi C để gom vào `exports/before/`.
+3. Nhận danh sách lỗi từ C, xem lại bằng chứng và sửa lỗi đã xác nhận trên CVAT.
+4. Save và export lại **2 ZIP mới**, gửi C để gom vào `exports/after/`. Giữ cả bản trước sửa và sau sửa.
 
-- **2 ZIP before + 2 ZIP after** của c3.
-- **2 ZIP overlap** của c1, tên task có đuôi `-r2`.
-- Ghi chú ca khó và giải thích bất đồng sau khi hoàn tất độc lập.
+### Phần 2 — Tự gán c1, độc lập với A
+
+**A đã phụ trách c1, nhưng B vẫn phải tự gán một bản c1 riêng.** Đây là yêu cầu đo đồng thuận: C sẽ so sánh hai bản để xem A/B hiểu và áp dụng guideline giống nhau tới mức nào.
+
+| Dữ liệu | File cần làm | Cần gán gì? |
+|---|---|---|
+| 1 video | `g01-c1.mp4` | Box track mặt tài xế, các state và event đầy đủ như khi gán c3 |
+| Ảnh tổng hợp 1 | `g01-c1_f00024.png` | 1 box mặt + 50 landmark thuộc 7 cụm, cùng group |
+| Ảnh tổng hợp 2 | `g01-c1_f00143.png` | Như trên |
+| Ảnh tổng hợp 3 | `g01-c1_f00292.png` | Như trên |
+
+**B không cần gán ảnh LaPa của c1.**
+
+1. Tạo task riêng theo hướng dẫn `create-tasks --clips c1 --replica 2` (dry-run trước). Có **2 task đuôi `-r2`**: một task video và một task landmark chứa 3 ảnh tổng hợp.
+2. Tự xem dữ liệu và gán từ đầu trên CVAT của B. Không sao chép nhãn, xem ảnh chụp nhãn hoặc trao đổi đáp án c1 của A trước khi cả hai hoàn thành.
+3. Gán xong và Save; export **2 ZIP annotations-only đuôi `-r2`**, gửi riêng cho C để gom vào `exports/overlap/`.
+4. Giữ nguyên bản độc lập đã gửi để C đo đồng thuận. Không sửa theo bản A trước khi đo.
+5. Sau khi C có kết quả, A/B mới cùng C xem các chỗ khác nhau, giải thích bằng chứng và thống nhất cách xử lý.
+
+`replica 2` là tên bản task riêng của B; `overlap` là phần dữ liệu c1 được cả A và B gán để so sánh.
+
+### B cần bàn giao những gì?
+
+| Thời điểm | B gửi C | Nơi C gom file |
+|---|---|---|
+| Gán c3 xong lần đầu | 2 ZIP c3: 1 state + 1 landmark | `exports/before/` |
+| Sửa c3 xong theo QC | 2 ZIP c3 mới: 1 state + 1 landmark | `exports/after/` |
+| Hoàn thành c1 độc lập | 2 ZIP c1 đuôi `-r2`: 1 state + 1 landmark | `exports/overlap/` |
+
+Tổng cộng B gửi **6 ZIP qua các lượt**. Đồng thời gửi D ghi chú ca khó, lỗi đã sửa và giải thích bất đồng sau khi đo. Mọi ZIP chỉ chứa nhãn, không kèm ảnh/video, và được kiểm metadata trước khi chia sẻ.
 
 ## 4. Thành viên C — Gom dữ liệu, review và QC
 
